@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBone Age Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <h1>Radiology Prediction System</h1>
+                <li><a href="/">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>SmartBone Age Predictor</h1>
+            <p>The advanced AI-powered system to predict bone age using X-ray images.</p>
+            <form action="/" method="POST" enctype="multipart/form-data">
+                <input type="file" name="file" accept="image/*" required>
+                <input type="text" name="real_age" placeholder="Real Age" required>
+                <button type="submit">Predict Bone Age</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SmartBone Age Predictor. All Rights Reserved.</p>
+        <div class="footer-images">
+            <img src="https://media.istockphoto.com/id/1409138328/photo/radiology-doctor-working-diagnose-treatment-virtual-human-lungs-and-long-covid-19-on-modern.jpg?s=1024x1024&w=is&k=20&c=nB0vYd0CwOy-DTGVW1RB7slmoJ0nGysxZnQY21B6LdE=" >
+            <img src="https://media.istockphoto.com/id/1311263197/photo/doctor-team.jpg?s=2048x2048&w=is&k=20&c=OA-9yTjwh8pQO0YVtmBzUCJpZO01dcmK-6WIqZmyVUg=">
+            <img src="https://media.istockphoto.com/id/1311263242/photo/doctor-team.jpg?s=1024x1024&w=is&k=20&c=t3f32utjJHEc_CizAwC5MsoM8wuXX8Jm7CxSYJug76g=">
+            <img src="https://media.istockphoto.com/id/1251351960/vector/pulmonology-specialist-professional-doctor-character-holding-x-ray-image-of-lungs-learning.jpg?s=2048x2048&w=is&k=20&c=V1-eCfIo1dQlegWGqTzPjcVtQlfkv12xFF4b6JAa-Yc=">
+        </div>
+    </footer>
+</body>
+</html>
